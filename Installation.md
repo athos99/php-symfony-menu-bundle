@@ -1,8 +1,8 @@
 # Installation
 
-Require the ``republique-et-canton-de-geneve/menu-bundle`` package in your composer.json and update your dependencies:
+Require the ``athos99/menu-bundle`` package in your composer.json and update your dependencies:
 ```
-composer require republique-et-canton-de-geneve/menu-bundle
+composer require athos99/menu-bundle
 ```
 
 

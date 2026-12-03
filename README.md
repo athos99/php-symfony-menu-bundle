@@ -106,7 +106,7 @@ The bundle should be automatically enabled by Symfony Flex. If you don't use Fle
 
 ```
 composer config extra.symfony.allow-contrib true
-composer require republique-et-canton-de-geneve/menu-bundle
+composer require athos99/menu-bundle
 ```
 
 ## Documentation
@@ -119,10 +119,10 @@ Released under the Apache-2.0 license
 
 ## Quality and test code
 Code coverage :
-![coverage line](https://raw.githubusercontent.com/republique-et-canton-de-geneve/menu-bundle/refs/heads/main/coverage_line.svg)
-![coverage branche](https://raw.githubusercontent.com/republique-et-canton-de-geneve/menu-bundle/refs/heads/main/coverage_branch.svg)
+![coverage line](https://raw.githubusercontent.com/athos99/php-symfony-menu-bundle/refs/heads/main/coverage_line.svg)
+![coverage branche](https://raw.githubusercontent.com/athos99/php-symfony-menu-bundle/refs/heads/main/coverage_branch.svg)
 
-[![phpunit](https://github.com/republique-et-canton-de-geneve/menu-bundle/actions/workflows/phpunit.yml/badge.svg)](https://github.com/republique-et-canton-de-geneve/menu-bundle/actions/workflows/phpunit.yml)
-[![phpstan](https://github.com/republique-et-canton-de-geneve/menu-bundle/actions/workflows/phpstan.yml/badge.svg)](https://github.com/republique-et-canton-de-geneve/menu-bundle/actions/workflows/phpstan.yml)
-[![rector](https://github.com/republique-et-canton-de-geneve/menu-bundle/actions/workflows/rector.yml/badge.svg)](https://github.com/republique-et-canton-de-geneve/menu-bundle/actions/workflows/rector.yml)
-[![php-cs-fixer](https://github.com/republique-et-canton-de-geneve/menu-bundle/actions/workflows/php-cs-fixer.yml/badge.svg)](https://github.com/republique-et-canton-de-geneve/menu-bundle/actions/workflows/php-cs-fixer.yml)
+[![phpunit](https://github.com/athos99/php-symfony-menu-bundle/actions/workflows/phpunit.yml/badge.svg)](https://github.com/athos99/php-symfony-menu-bundle/actions/workflows/phpunit.yml)
+[![phpstan](https://github.com/athos99/php-symfony-menu-bundle/actions/workflows/phpstan.yml/badge.svg)](https://github.com/athos99/php-symfony-menu-bundle/actions/workflows/phpstan.yml)
+[![rector](https://github.com/athos99/php-symfony-menu-bundle/actions/workflows/rector.yml/badge.svg)](https://github.com/athos99/php-symfony-menu-bundle/actions/workflows/rector.yml)
+[![php-cs-fixer](https://github.com/athos99/php-symfony-menu-bundle/actions/workflows/php-cs-fixer.yml/badge.svg)](https://github.com/athos99/php-symfony-menu-bundle/actions/workflows/php-cs-fixer.yml)

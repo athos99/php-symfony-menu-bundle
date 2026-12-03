@@ -17,7 +17,7 @@ either a `route` (internal), an `url` (external), or a list of `subItems`
 
 ```bash
 composer config extra.symfony.allow-contrib true
-composer require republique-et-canton-de-geneve/menu-bundle
+composer require athos99/menu-bundle
 ```
 
 The bundle is enabled automatically by Symfony Flex. Without Flex, add it to

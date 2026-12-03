@@ -1,5 +1,5 @@
 {
-    "name": "republique-et-canton-de-geneve/menu-bundle",
+    "name": "athos99/menu-bundle",
     "version": "1.0.0",
     "description": "A Symfony bundle to dynamically manage menus from a controller or a twig view, and to statically configure one or more menus",
     "type": "symfony-bundle",
@@ -51,5 +51,9 @@
         "allow-plugins": {
             "phpstan/extension-installer": true
         }
+    },
+    "support": {
+        "source": "https://github.com/athos99/php-symfony-menu-bundle",
+        "issues": "https://github.com/athos99/php-symfony-menu-bundle/issues"
     }
 }

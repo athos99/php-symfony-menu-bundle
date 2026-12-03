@@ -1,6 +1,6 @@
 ---
 # config/packages/menu.yaml
-# https://github.com/republique-et-canton-de-geneve/menu-bundle/blob/main/config.md
+# https://github.com/athos99/php-symfony-menu-bundle/blob/main/config.md
 
 menu:
   # Static menus: each entry declares a menu class (extends EtatGeneve\MenuBundle\Menu)
