@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+rm -R var/* 2>/dev/null
+chmod 0777 -R var 2>/dev/null
+rm .php-cs-fixer.cache
+rm .phpcs-cache

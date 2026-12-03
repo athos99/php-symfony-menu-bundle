@@ -1,0 +1,13 @@
+---
+# config/packages/menu.yaml
+# https://github.com/republique-et-canton-de-geneve/menu-bundle/blob/main/config.md
+
+menu:
+  # Static menus: each entry declares a menu class (extends EtatGeneve\MenuBundle\Menu)
+  # that is registered as a service and can be injected in a controller.
+  menus:
+    main:
+      class: App\Menu\Menu
+    admin:
+      class: App\Menu\MenuAdmin
+...
