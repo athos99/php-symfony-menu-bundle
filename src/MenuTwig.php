@@ -1,6 +1,6 @@
 <?php
 
-namespace EtatGeneve\MenuBundle;
+namespace Athos99\MenuBundle;
 
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\RequestStack;

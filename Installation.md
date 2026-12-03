@@ -14,7 +14,7 @@ The bundle should be automatically enabled by Symfony Flex. If you don't use Fle
 
 return [
     // ...
-    EtatGeneve\MenuBundle\MenuBundle::class => ['all' => true],
+    Athos99\MenuBundle\MenuBundle::class => ['all' => true],
     // ...
 ];
 ```

@@ -1,6 +1,6 @@
 <?php
 
-namespace EtatGeneve\MenuBundle;
+namespace Athos99\MenuBundle;
 
 class MenuRegistry
 {

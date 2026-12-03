@@ -1,6 +1,6 @@
 <?php
 
-namespace EtatGeneve\MenuBundle;
+namespace Athos99undle;
 
 use Symfony\Component\Config\Definition\Builder\ArrayNodeDefinition;
 use Symfony\Component\Config\Definition\Configurator\DefinitionConfigurator;

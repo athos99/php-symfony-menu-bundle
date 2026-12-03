@@ -3,7 +3,7 @@
 # https://github.com/athos99/php-symfony-menu-bundle/blob/main/config.md
 
 menu:
-  # Static menus: each entry declares a menu class (extends EtatGeneve\MenuBundle\Menu)
+  # Static menus: each entry declares a menu class (extends Athos99\MenuBundle\Menu)
   # that is registered as a service and can be injected in a controller.
   menus:
     main:

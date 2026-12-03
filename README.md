@@ -22,15 +22,15 @@ menu:
 ...
 ```
 
-Each menu class extends `EtatGeneve\MenuBundle\Menu` and builds its items in the
+Each menu class extends `Athos99\MenuBundle\Menu` and builds its items in the
 constructor through the `menuTwig` property:
 
 ```php
 namespace App\Menu;
 
-use EtatGeneve\MenuBundle\Menu;
-use EtatGeneve\MenuBundle\MenuItem;
-use EtatGeneve\MenuBundle\MenuTwig;
+use Athos99\MenuBundle\Menu;
+use Athos99\MenuBundle\MenuItem;
+use Athos99\MenuBundle\MenuTwig;
 
 class Menu extends Menu
 {
@@ -55,7 +55,7 @@ class Menu extends Menu
 ### From a controller
 
 ```php
-use EtatGeneve\MenuBundle\Menu;
+use Athos99\MenuBundle\Menu;
 
 class BaseController extends AbstractController
 {

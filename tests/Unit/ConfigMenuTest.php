@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace EtatGeneve\MenuBundle\Tests\Unit;
+namespace Athos99\MenuBundle\Tests\Unit;
 
-use EtatGeneve\MenuBundle\ConfigMenu;
-use EtatGeneve\MenuBundle\MenuTwig;
+use Athos99\MenuBundle\ConfigMenu;
+use Athos99\MenuBundle\MenuTwig;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpFoundation\RequestStack;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;

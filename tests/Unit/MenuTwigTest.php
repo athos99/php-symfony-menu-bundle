@@ -1,9 +1,9 @@
 <?php
 
-namespace EtatGeneve\MenuBundle\Tests\Unit;
+namespace Athos99\MenuBundle\Tests\Unit;
 
-use EtatGeneve\MenuBundle\MenuItem;
-use EtatGeneve\MenuBundle\MenuTwig;
+use Athos99\MenuBundle\MenuItem;
+use Athos99\MenuBundle\MenuTwig;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\RequestStack;

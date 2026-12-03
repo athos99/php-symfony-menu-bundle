@@ -5,7 +5,7 @@ See [documentation.md](documentation.md) for full documentation with examples.
 ## Config
 
 You can statically declare one or more menus in your yaml configuration. Each menu
-corresponds to a class extending `EtatGeneve\MenuBundle\Menu`:
+corresponds to a class extending `Athos99\MenuBundle\Menu`:
 
 ```
 ---
@@ -50,7 +50,7 @@ Inject the `Menu` base class (or a specific menu service) and use its `menuTwig`
 property:
 
 ```php
-use EtatGeneve\MenuBundle\Menu;
+use Athos99\MenuBundle\Menu;
 
 class BaseController extends AbstractController
 {

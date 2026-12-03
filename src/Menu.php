@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace EtatGeneve\MenuBundle;
+namespace Athos99\MenuBundle;
 
 class Menu
 {

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace EtatGeneve\MenuBundle\Tests\Unit;
+namespace Athos99\MenuBundle\Tests\Unit;
 
-use EtatGeneve\MenuBundle\MenuItem;
+use Athos99\MenuBundle\MenuItem;
 use PHPUnit\Framework\TestCase;
 
 class MenuItemTest extends TestCase

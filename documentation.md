@@ -24,7 +24,7 @@ The bundle is enabled automatically by Symfony Flex. Without Flex, add it to
 `config/bundles.php`:
 
 ```php
-EtatGeneve\MenuBundle\MenuBundle::class => ['all' => true],
+Athos99\MenuBundle\MenuBundle::class => ['all' => true],
 ```
 
 ---
@@ -85,9 +85,9 @@ menu:
 
 namespace App\Menu;
 
-use EtatGeneve\MenuBundle\Menu;
-use EtatGeneve\MenuBundle\MenuItem;
-use EtatGeneve\MenuBundle\MenuTwig;
+use Athos99\MenuBundle\Menu;
+use Athos99\MenuBundle\MenuItem;
+use Athos99\MenuBundle\MenuTwig;
 
 class Menu extends Menu
 {
@@ -116,15 +116,15 @@ class Menu extends Menu
 
 ### 3.3 Use the menu in a controller
 
-The base `EtatGeneve\MenuBundle\Menu` is injectable directly:
+The base `Athos99\MenuBundle\Menu` is injectable directly:
 
 ```php
 <?php
 
 namespace App\Controller;
 
-use EtatGeneve\MenuBundle\Menu;
-use EtatGeneve\MenuBundle\MenuItem;
+use Athos99\MenuBundle\Menu;
+use Athos99\MenuBundle\MenuItem;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -288,9 +288,9 @@ your menu class and conditionally add items.
 
 namespace App\Menu;
 
-use EtatGeneve\MenuBundle\Menu;
-use EtatGeneve\MenuBundle\MenuItem;
-use EtatGeneve\MenuBundle\MenuTwig;
+use Athos99\MenuBundle\Menu;
+use Athos99\MenuBundle\MenuItem;
+use Athos99\MenuBundle\MenuTwig;
 use Symfony\Bundle\SecurityBundle\Security;
 
 class MenuAdmin extends Menu
@@ -336,7 +336,7 @@ To compare an external URL, use `isUrlMenuItemActive()`.
 `MenuRegistry` lists the menus declared in YAML (name → service id):
 
 ```php
-use EtatGeneve\MenuBundle\MenuRegistry;
+use Athos99\MenuBundle\MenuRegistry;
 
 class MyController extends AbstractController
 {
@@ -385,9 +385,9 @@ menu:
 
 namespace App\Menu;
 
-use EtatGeneve\MenuBundle\Menu;
-use EtatGeneve\MenuBundle\MenuItem;
-use EtatGeneve\MenuBundle\MenuTwig;
+use Athos99\MenuBundle\Menu;
+use Athos99\MenuBundle\MenuItem;
+use Athos99\MenuBundle\MenuTwig;
 
 class Menu extends Menu
 {
@@ -420,8 +420,8 @@ class Menu extends Menu
 
 namespace App\Controller;
 
-use EtatGeneve\MenuBundle\Menu;
-use EtatGeneve\MenuBundle\MenuItem;
+use Athos99\MenuBundle\Menu;
+use Athos99\MenuBundle\MenuItem;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Response;
 
@@ -444,9 +444,9 @@ class IndexController extends AbstractController
 
 ## 11. Class reference
 
-- `EtatGeneve\MenuBundle\Menu` — base class of a menu.
-- `EtatGeneve\MenuBundle\MenuItem` — menu item (label, route/url, sub-items).
-- `EtatGeneve\MenuBundle\MenuTwig` — Twig extension + menu storage.
-- `EtatGeneve\MenuBundle\ConfigMenu` — builds a menu from a YAML config.
-- `EtatGeneve\MenuBundle\MenuRegistry` — registry of configured menus.
-- `EtatGeneve\MenuBundle\MenuBundle` — Symfony bundle (DI + configuration).
+- `Athos99\MenuBundle\Menu` — base class of a menu.
+- `Athos99\MenuBundle\MenuItem` — menu item (label, route/url, sub-items).
+- `Athos99\MenuBundle\MenuTwig` — Twig extension + menu storage.
+- `Athos99\MenuBundle\ConfigMenu` — builds a menu from a YAML config.
+- `Athos99\MenuBundle\MenuRegistry` — registry of configured menus.
+- `Athos99\MenuBundle\MenuBundle` — Symfony bundle (DI + configuration).

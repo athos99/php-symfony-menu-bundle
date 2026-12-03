@@ -31,12 +31,12 @@
     ],
     "autoload": {
         "psr-4": {
-            "EtatGeneve\\MenuBundle\\": "src/"
+            "Athos99\\MenuBundle\\": "src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "EtatGeneve\\MenuBundle\\Tests\\": "Tests/"
+            "Athos99\\MenuBundle\\Tests\\": "Tests/"
         }
     },
     "authors": [

@@ -1,8 +1,8 @@
 <?php
 
-namespace EtatGeneve\MenuBundle\Tests\Unit;
+namespace Athos99\MenuBundle\Tests\Unit;
 
-use EtatGeneve\MenuBundle\MenuBundle;
+use Athos99\MenuBundle\MenuBundle;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Config\Definition\Builder\TreeBuilder;
 use Symfony\Component\Config\Definition\Configurator\DefinitionConfigurator;
