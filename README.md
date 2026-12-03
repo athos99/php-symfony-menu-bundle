@@ -106,7 +106,7 @@ The bundle should be automatically enabled by Symfony Flex. If you don't use Fle
 
 ```
 composer config extra.symfony.allow-contrib true
-composer require athos99/menu-bundle
+composer require athos99/symfony-menu-bundle
 ```
 
 ## Documentation

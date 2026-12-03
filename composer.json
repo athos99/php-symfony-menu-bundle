@@ -1,5 +1,5 @@
 {
-    "name": "athos99/menu-bundle",
+    "name": "athos99/symfony-menu-bundle",
     "version": "1.0.0",
     "description": "A Symfony bundle to dynamically manage menus from a controller or a twig view, and to statically configure one or more menus",
     "type": "symfony-bundle",
